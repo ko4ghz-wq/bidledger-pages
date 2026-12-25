@@ -17,22 +17,21 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:#64748b;font-size
     <p>BidLedger</p>
   </header>
   <main>
-    <p><strong>Effective date:</strong> December 24, 2026</p>
+    <p><strong>Effective date:</strong> December 25, 2026</p>
 
     <p>BidLedger ("the app") helps contractors and businesses turn vendor bids and quotes into customer quotes and proposals. This policy explains how the app handles information.</p>
 
     <h2>Overview</h2>
-    <p>BidLedger has no user accounts or sign-in, no analytics, no advertising, and no third-party tracking. We do not sell your information or share it for advertising.</p>
+    <p>BidLedger works 100% on your device. It has no user accounts or sign-in, no external servers, no analytics, no advertising, and no third-party tracking. We do not collect, transmit, sell, or share your information.</p>
 
     <h2>Information stored on your device</h2>
-    <p>Your bids and vendor quotes, line items, margins and pricing, fees and add-ons, templates, customer details, company information, and any company logo you add are stored on your device, in the app's local storage. This information stays on your device unless you choose to share a proposal or quote yourself, for example through Messages, Mail, AirDrop, or Files.</p>
+    <p>Your bids and vendor quotes, line items, margins and pricing, fees and add-ons, templates, customer details, company information, and any company logo you add are stored solely on your device, in the app's local storage. This information stays on your device unless you choose to share a proposal or quote yourself, for example through Messages, Mail, AirDrop, or Files.</p>
 
-    <h2>AI quote scanning</h2>
-    <p>If you choose to scan a vendor quote, such as a PDF, photo, image, or pasted quote text, that file or text is sent to BidLedger's hosted server (<a href="https://bidledger-7010.apps.grok.bot">https://bidledger-7010.apps.grok.bot</a>). The server passes it to the Google Gemini API solely to extract the vendor details, line items, and fees so they can be added to your bid. The extracted results are returned to the app and saved on your device.</p>
-    <p>AI scanning is optional. You can enter line items manually. Standard CSV files are parsed on your device and are not sent anywhere. If a CSV is unusually formatted and no line items are detected locally, the app falls back to AI extraction: the CSV contents are sent to BidLedger's hosted server and passed to the Google Gemini API to extract the line items. Scanned files are processed to extract quote details and are not sold or shared for advertising. Google's handling of data sent through the Gemini API is also governed by Google's own terms and privacy policies.</p>
+    <h2>On-device quote scanning</h2>
+    <p>All vendor quote imports—including PDFs, camera photos, photo library images, CSV/TSV files, and pasted quote text—are processed 100% locally on your device using Apple's built-in PDFKit and Vision text recognition frameworks and local parsing. No uploaded files, photos, or quote text are ever sent to any external server or third-party AI service.</p>
 
     <h2>Camera and photos</h2>
-    <p>If you take a photo of a vendor quote or pick one from Photos or Files, it is used only to import or scan that quote. A company logo you add is resized and stored on your device so it can appear on your proposals.</p>
+    <p>If you take a photo of a vendor quote or pick one from Photos or Files, it is processed solely on your device to extract quote line items. A company logo you add is resized and stored locally on your device so it can appear on your proposals.</p>
 
     <h2>Sharing proposals</h2>
     <p>When you share, save, text, email, or print a proposal or quote, you decide where it goes using the iOS share sheet. Any service you choose is governed by that service's own privacy policy.</p>
